@@ -1,9 +1,9 @@
-Welcome to the ELIM_18-19_Foody wiki!
+# Welcome to the ELIM_18-19_Foody wiki!
 
-Encadrant : 
+## Encadrant : 
 Jean-Yves TIGLI : Jean-Yves.TIGLI@unice.fr
 
-Etudiants :
+## Etudiants :
 Fahim BELLILI
 Tarik HAMLAT
 Thibault B
