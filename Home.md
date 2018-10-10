@@ -1,6 +1,6 @@
 # Foody : Application mobile d'analyse de produits alimentaires 
 
-## Description (Pitch): 
+## Description : 
 L'application Foody permet d'afficher des informations sur les produits alimentaires. Elle affiche aussi si le produit est bon, moyen ou mauvais par rapport à ses composants.
 
 ## Encadrant : 
