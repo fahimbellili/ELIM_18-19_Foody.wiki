@@ -11,4 +11,5 @@ Fahim BELLILI : fahim.bellili@etu.unice.fr \
 Tarik HAMLAT : tarik.hamlat@etu.unice.fr \
 Thibault B : thibault.bondon@etu.univ-cotedazur.fr
 
-
+## Pages : 
+[Description du projet](https://github.com/fahimbellili/ELIM_18-19_Foody/wiki/Description-du-projet)
