@@ -7,9 +7,8 @@ L'application Foody permet d'afficher des informations sur les produits alimenta
 Jean-Yves TIGLI : Jean-Yves.TIGLI@unice.fr
 
 ## Etudiants :
-Fahim BELLILI : fahim.bellili@etu.unice.fr
-Tarik HAMLAT : tarik.hamlat@etu.unice.fr
+Fahim BELLILI : fahim.bellili@etu.unice.fr \
+Tarik HAMLAT : tarik.hamlat@etu.unice.fr \
 Thibault B : thibault.bondon@etu.univ-cotedazur.fr
 
-## Description du projet
-##
+
