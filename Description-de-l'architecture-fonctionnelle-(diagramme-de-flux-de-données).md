@@ -2,3 +2,8 @@
 
 ## diagramme de flux de données:
 
+![diagrammeflux](https://user-images.githubusercontent.com/33619296/46728285-c227c080-cc82-11e8-8d55-90807ac9839e.png)
+
+### Collecte de données:
+
+Le code barre sera récupéré via la camera à l'aide d'une API de lecteur de code barre
