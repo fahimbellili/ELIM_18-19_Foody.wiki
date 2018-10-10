@@ -12,9 +12,9 @@ Tarik HAMLAT : tarik.hamlat@etu.unice.fr \
 Thibault B : thibault.bondon@etu.univ-cotedazur.fr
 
 ## Pages : 
-[Description du projet](https://github.com/fahimbellili/ELIM_18-19_Foody/wiki/Description-du-projet)
-[Description de l'architecture fonctionnelle (diagramme de flux de données)]()
-[Collectes d'informations nécessaires au projet comme des mesures capteurs]()
-[Stockage des données]()
-[]()
-[]()
+1. [Description du projet](https://github.com/fahimbellili/ELIM_18-19_Foody/wiki/Description-du-projet)
+2. [Description de l'architecture fonctionnelle (diagramme de flux de données)]()
+3. [Description du modèle de déploiement]()
+4. [Description des outils méthodologiques et de développement / déploiement]()
+5. [Sprints]()
+
