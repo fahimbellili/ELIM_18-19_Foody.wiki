@@ -13,8 +13,8 @@ Thibault B : thibault.bondon@etu.univ-cotedazur.fr
 
 ## Pages : 
 1. [Description du projet](https://github.com/fahimbellili/ELIM_18-19_Foody/wiki/Description-du-projet)
-2. [Description de l'architecture fonctionnelle (diagramme de flux de données)]()
-3. [Description du modèle de déploiement]()
-4. [Description des outils méthodologiques et de développement / déploiement]()
-5. [Sprints]()
+2. [Description de l'architecture fonctionnelle (diagramme de flux de données)](https://github.com/fahimbellili/ELIM_18-19_Foody/wiki/Description-de-l'architecture-fonctionnelle-(diagramme-de-flux-de-donn%C3%A9es))
+3. [Description du modèle de déploiement](https://github.com/fahimbellili/ELIM_18-19_Foody/wiki/Description-du-mod%C3%A8le-de-d%C3%A9ploiement)
+4. [Description des outils méthodologiques et de développement / déploiement](https://github.com/fahimbellili/ELIM_18-19_Foody/wiki/Description-des-outils-m%C3%A9thodologiques-et-de-d%C3%A9veloppement---d%C3%A9ploiement)
+5. [Sprints](https://github.com/fahimbellili/ELIM_18-19_Foody/wiki/Sprints)
 
