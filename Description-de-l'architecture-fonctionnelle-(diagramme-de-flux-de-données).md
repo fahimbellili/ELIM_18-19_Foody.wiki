@@ -8,7 +8,7 @@
 
 Le code barre sera récupéré via la camera à l'aide d'une API de lecteur de code barre.
 
-###Stockage des données:
+### Stockage des données:
 
 Nous utiliserons la base de donnée fournie par OpenFoodFact.
  
