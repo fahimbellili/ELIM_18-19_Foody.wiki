@@ -15,3 +15,7 @@ Nous utiliserons la base de donnée fournie par OpenFoodFact.
 ### Traitements des données:
 
 Les données seront classifiées à l'aide de l'algorithme decision forest proposé par Alglib.
+
+### Interface Utilisateur:
+
+Application Android.
