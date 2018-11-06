@@ -18,4 +18,4 @@ Les données seront classifiées à l'aide de l'algorithme decision forest propo
 
 ### Interface Utilisateur:
 
-Application Android.
+Une application Native Android qui affichera au résultat du scan les informations nutritionnelles du produit ainsi qu'une pastille de couleur indiquant la classification du produit (vert:bon/orange:moyen/rouge:mauvais).
