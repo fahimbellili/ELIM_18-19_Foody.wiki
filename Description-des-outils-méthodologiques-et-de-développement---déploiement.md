@@ -6,6 +6,8 @@ ZXing - [Google](https://opensource.google.com/projects/zxing)
 
 Open Food Facts - [Communautaire](https://fr.openfoodfacts.org/)
 
+Firebase [Firebase](https://firebase.google.com/)
+
 ## Sprints
 Le premier sprint aura pour objectif de produire un MVP à valider par le client (M. Tigli) et d’échanger avec lui pour de s’assurer que nous sommes sur la bonne voie.
 
