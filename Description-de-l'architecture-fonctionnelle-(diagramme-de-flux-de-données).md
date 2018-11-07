@@ -6,11 +6,11 @@
 
 ### Collecte de données:
 
-Le code barre sera récupéré via la camera à l'aide d'une API de lecteur de code barre.
+Le code barre sera récupéré via la camera à l'aide de l'API zxing de google proposant un lecteur de code barre.
 
 ### Stockage des données:
 
-Nous utiliserons la base de donnée fournie par OpenFoodFact.
+Nous utiliserons la base de donnée fournie par OpenFoodFact , une grosse base de données concernant les produits d'alimentation mis en vente dans le commerce.
  
 ### Traitements des données:
 
