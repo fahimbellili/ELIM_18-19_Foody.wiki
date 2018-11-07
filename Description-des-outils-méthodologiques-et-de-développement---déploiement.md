@@ -14,6 +14,7 @@ Le premier sprint aura pour objectif de produire un MVP à valider par le client
 
 ### Sprint 2
 Introduire de l'apprentissage : collecter les données à traiter.
+
 Gestion des données sur l'appareil 
 
 ### Sprint 3
