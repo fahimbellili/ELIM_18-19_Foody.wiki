@@ -10,7 +10,7 @@ Firebase - [Google](https://firebase.google.com/)
 
 ## Sprints
 ### Sprint 1 
-Le premier sprint aura pour objectif de produire un MVP à valider par le client (M. Tigli) et d’échanger avec lui pour de s’assurer que nous sommes sur la bonne voie. le MVP sera un lecteur de code barre renvoyant les informations du produit récupéré depuis la base OpenFoodFact.
+Le premier sprint aura pour objectif d'implémenter un lecteur de code barre renvoyant les informations du produit récupéré depuis la base OpenFoodFact.
 
 ### Sprint 2
 Introduire de l'apprentissage : collecter les données à traiter.
