@@ -1,10 +1,7 @@
 # Foody : Application mobile d'analyse de produits alimentaires 
 
 ## Description : 
-L'application Foody permet de scanner les produits alimentaires ou leur code-barres pour obtenir des données sur ingrédients, les additifs et les données nutritionnelles. Elle affiche aussi si un produit est bon, moyen ou mauvais par rapport à sa composition.
-
-  pour obtenir des données sur les ingrédients, les additifs et les données nutritionnelles.
-
+L'application Foody permet de scanner les produits alimentaires grâce à leurs code-barres pour obtenir des données sur les ingrédients dans le but d'afficher si un produit est bon, moyen ou mauvais par rapport à sa composition.
 
 ## Encadrant : 
 Jean-Yves TIGLI : Jean-Yves.TIGLI@unice.fr
