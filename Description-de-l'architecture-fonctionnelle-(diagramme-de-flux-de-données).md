@@ -10,7 +10,7 @@ Le code barre sera récupéré via la camera du smartphone de l'utilisateur à l
 
 ### Stockage des données:
 
-Nous utiliserons la base de donnée fournie par OpenFoodFact , une grosse base de données concernant les produits d'alimentation mis en vente dans le commerce.
+Nous utiliserons la base de donnée fournie par OpenFoodFact , une grosse base de données concernant les produits d'alimentation mis en vente dans le commerce , pour recupérer les informations sur les produits à partir du code scanner.
  
 ### Traitements des données:
 
