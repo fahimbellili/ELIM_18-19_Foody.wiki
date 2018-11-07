@@ -10,7 +10,10 @@ Firebase - [Google](https://firebase.google.com/)
 
 ## Sprints
 ### Sprint 1 
-Le premier sprint aura pour objectif d'implémenter un lecteur de code barre renvoyant les informations du produit récupéré depuis la base OpenFoodFact.
+Le premier sprint aura pour objectif d'implémenter un lecteur de code barre renvoyant le code du produit.
+
+### Sprint 2
+Obtenir et afficher les informations du produit scanné depuis la base OpenFoodFact.
 
 ### Sprint 2
 Introduire de l'apprentissage : collecter les données à traiter.
