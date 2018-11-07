@@ -1,5 +1,3 @@
-# 2.Description de l'architecture fonctionnelle
-
 ## diagramme de flux de données:
 
 ![diagrammeflux](https://user-images.githubusercontent.com/33619296/46728285-c227c080-cc82-11e8-8d55-90807ac9839e.png)
