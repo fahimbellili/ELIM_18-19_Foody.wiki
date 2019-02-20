@@ -17,4 +17,3 @@ Thibault B : thibault.bondon@etu.univ-cotedazur.fr
 3. [Description du modèle de déploiement](https://github.com/fahimbellili/ELIM_18-19_Foody/wiki/Description-du-mod%C3%A8le-de-d%C3%A9ploiement)
 4. [Description des outils méthodologiques et de développement / déploiement](https://github.com/fahimbellili/ELIM_18-19_Foody/wiki/Description-des-outils-m%C3%A9thodologiques-et-de-d%C3%A9veloppement---d%C3%A9ploiement)
 5. [Sprints](https://github.com/fahimbellili/ELIM_18-19_Foody/wiki/Sprints)
-
