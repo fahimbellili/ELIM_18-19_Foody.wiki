@@ -4,7 +4,7 @@
 
 ### Collecte de données:
 
-Le code barre sera récupéré via la camera du smartphone de l'utilisateur à l'aide de l'API zxing de google proposant un lecteur de code barre.
+La camera du smartphone de l'utilisateur à l'aide de l'API PanaCamera.
 
 ### Stockage des données:
 
@@ -12,8 +12,8 @@ Nous utiliserons la base de donnée fournie par OpenFoodFact , une grosse base d
  
 ### Traitements des données:
 
-Les données seront classifiées à l'aide de l'algorithme decision forest proposé par Alglib qui prendra en entrée les différentes composantes nutritionnelles du produit pour reconnaître et donner en sortie la classification du produit c'est à dire s'il est plus ou moins bon ou mauvais. 
+Les données seront traitées à l'aide de ML Kit proposé par Google qui prendra en entrée la bitmap du produit pour le reconnaître et donner en sortie un résultat s'il est comestible ou pas. 
 
 ### Interface Utilisateur:
 
-Une application Native Android qui affichera au résultat du scan les informations nutritionnelles du produit ainsi qu'une pastille de couleur indiquant la classification du produit (vert:bon/orange:moyen/rouge:mauvais).
+Une application Native Android qui affichera au résultat de la photo de la caméra, si un produit est comestible ou pas ainsi que les informations nutritionnelles de ce produit.
