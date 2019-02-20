@@ -8,7 +8,7 @@ La camera du smartphone de l'utilisateur à l'aide de l'API PanaCamera.
 
 ### Stockage des données:
 
-Nous utiliserons la base de donnée fournie par OpenFoodFact , une grosse base de données concernant les produits d'alimentation mis en vente dans le commerce , pour récupérer les informations sur les produits à partir du code scanner.
+Nous utiliserons la base de donnée fournie par OpenFoodFact , une grosse base de données concernant les produits d'alimentation mis en vente dans le commerce , pour récupérer les informations sur les produits à partir de leur photo.
  
 ### Traitements des données:
 
