@@ -1,7 +1,7 @@
 # Foody : Application mobile de reconnaissance de produits alimentaires 
 
 ## Description : 
-L'application Foody permet d'identifier, à partir d'une photo, s'il y a des produits comestibles.
+L'application Foody permet d'identifier, à partir d'une photo, s'il y a des produits comestibles et affiche ensuite leurs composantes nutritionnelles.
 
 ## Encadrant : 
 Jean-Yves TIGLI : Jean-Yves.TIGLI@unice.fr
