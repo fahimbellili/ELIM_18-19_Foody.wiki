@@ -1,5 +1,5 @@
 ## Outils de développement
-Nous avons pris la décision de créer notre application avec Android natif car il est plus accessible et plus facile d'utilisation pour la création d'applications mobiles.
+Nous avons pris la décision de créer notre application avec Android natif (Kotlin) car il est plus accessible et plus facile d'utilisation pour la création d'applications mobiles.
 
 ## Outils de déploiement et APIs
 ParaCamera - [ParaCamera](https://github.com/janishar/ParaCamera)
